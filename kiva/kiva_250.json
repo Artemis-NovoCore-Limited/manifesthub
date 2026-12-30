@@ -1,0 +1,16 @@
+{
+  "product_name": "Kiva",
+  "build_number": "20261230104935",
+  "build_type": "build_adhoc",
+  "version": "1.0",
+  "branch": "kiva_2.0.0",
+  "time": "2026-12-30_10_49",
+  "download_path": "http://172.16.254.19:9000/AdHoc_20261230_104935/Kiva.ipa",
+  "install_url": "itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/Artemis-NovoCore-Limited/manifesthub/main/kiva/kiva_250.plist",
+  "manifest_url": "https://raw.githubusercontent.com/Artemis-NovoCore-Limited/manifesthub/main/kiva/kiva_250.plist",
+  "jenkins_path": "http://localhost:8080/job/Kiva-iOS-Pro/250/",
+  "changelog": "版本号修改  ",
+  "debug_build": true,
+  "environment": "1",
+  "app_key": "1"
+}
